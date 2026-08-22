@@ -1,0 +1,11 @@
+pyttsx3==2.90
+SpeechRecognition==3.10.0
+numpy==1.24.3
+PyQt5==5.15.9
+pywin32==306
+pyautogui==0.9.54
+psutil==5.9.5
+pyOpenGL==3.1.7
+pyOpenGL-accelerate==3.1.7
+# Packaging dependencies
+pyinstaller==6.0.0

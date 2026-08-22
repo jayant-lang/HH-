@@ -1,0 +1,14 @@
+{
+  "name": "Jayant Tyagi",
+  "username": "Jayant Tyagi",
+  "email":  "Jayanttyagi1234@gmail.com",
+  "phone": "6395334199",
+  "age": "18",
+  "address": "House No. 100 niwari, near modinagar,ghaziabad",
+  "college": "Raj Kuma Goel Institute of Technology",
+  "degree": "Bachelor of Technology",
+  "branch": "Computer Science Engineering",
+  "skills": ["C", "C++", "Python", "HTML", "CSS", "JavaScript"],
+  "hobbies": ["Reading", "Traveling", "Coding", "Gaming"],
+  "Friend": ["Deepak", "Dhruv", "Kanak", "Kajal"]
+}

@@ -1,0 +1,8 @@
+.venv
+__pycache__
+.cache
+.git
+.gitignore
+Jarvis/
+*.pyc
+*.pkl
